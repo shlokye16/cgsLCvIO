@@ -61,8 +61,7 @@ cgsLCvIO/
 │                                #   Naive Bayes, hybrid model, 5-fold cross-validation
 ├── lcvio.csv                    # 274 synthetic entities
 ├── Papers/
-│   ├── Paper CGSR.pages         # Paper (Pages)
-│   └── Paper CGSR.tex           # Paper (LaTeX)
+│   ├── paper.tex (&.pdf)
 ├── LICENSE-BSD
 ├── LICENSE-MIT
 └── README.md
